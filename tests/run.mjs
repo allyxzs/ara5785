@@ -16,7 +16,7 @@ for (const file of required) {
 }
 
 const html = readFileSync(join(root, "index.html"), "utf8");
-for (const token of ["ARA 5785", "local-first", "EN", "PT", "ES"]) {
+for (const token of ["ARA 5785", "local-first", "English", "Português", "Español"]) {
   if (!html.includes(token)) {
     console.error(`index.html missing token: ${token}`);
     failures++;
